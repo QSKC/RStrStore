@@ -49,12 +49,10 @@ fn main() {
     let get_item_at_index = str_store.data.get(index);
     println!("get_item_at_index({}): {:?}", index, get_item_at_index);
 
-    // let v: i32 = Vec::new();
     let v = vec![1, 2, 3];
     let third: &i32 = &v[2];
     println!("third element of vector v (index_item_at_position_3): {third}");
-    // this will panic: let hundredth = &v[100];
-    // but using get method, you have control over what happens when trying to reach an index out of bounds
+    
     println!("and now for the get method and pattern matching the Option result");
     let third: Option<&i32> = v.get(2);
     match third {
